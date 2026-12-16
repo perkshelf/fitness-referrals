@@ -1,0 +1,57 @@
+{
+  "site": {
+    "name": "Perk Shelf: referral links",
+    "url": "https://perkshelf.github.io/fitness-referrals",
+    "author": "",
+    "indexnow_key": "8f3c2a71d94e4b6fa1c05e7d2b9a4f13"
+  },
+  "programs": [
+    {
+      "slug": "classpass-referral-code",
+      "brand": "ClassPass",
+      "category": "Fitness & wellness",
+      "referral_url": "https://classpass.com/refer/4UOGLAK823",
+      "code": "4UOGLAK823",
+      "friend_gets": "Up to 14 workouts when you join",
+      "i_get": "I receive a referral reward from ClassPass after you become a paying member",
+      "official_terms_url": "https://classpass.com/terms/refer-a-friend",
+      "official_help_url": "https://help.classpass.com/hc/en-us/articles/205058635-Can-I-refer-friends-to-ClassPass",
+      "last_verified": "2026-12-16",
+      "intro": "ClassPass lets you book fitness classes, gyms and wellness appointments (massages, saunas, facials) at thousands of studios with one monthly credit plan. New members who sign up through a friend's referral link get extra workouts when they join: the current offer is up to 14 workouts.",
+      "steps": [
+        "Open the referral link on this page (on your phone or computer).",
+        "Create a new ClassPass account. The link only works for people who have never had a ClassPass account.",
+        "Choose a plan and start your membership. The referral offer is applied to your account automatically.",
+        "Book classes or wellness appointments with your credits from the ClassPass app."
+      ],
+      "faq": [
+        {
+          "q": "Who can use this ClassPass referral link?",
+          "a": "New members only: people who have never had a ClassPass account (including a past free trial). ClassPass sets eligibility and excludes some places; at last check, residents of Washington state were not eligible for the referral program. Check the official terms for your country."
+        },
+        {
+          "q": "How many free workouts do I get?",
+          "a": "The current referral offer is up to 14 workouts when you join. The exact number depends on your city, plan and any promotion running at the time, and it is shown on the sign-up page before you pay."
+        },
+        {
+          "q": "Is there a ClassPass promo code I type in?",
+          "a": "The referral code is 4UOGLAK823, but ClassPass applies it through the link rather than a box you type into. Opening the link applies the offer to your new account automatically."
+        },
+        {
+          "q": "Do I lose anything by using a referral link?",
+          "a": "No. You pay the normal price for your plan and get the referral offer on top. The person who referred you receives a separate reward from ClassPass."
+        },
+        {
+          "q": "Do the referral workouts or credits expire?",
+          "a": "Referral credits are pooled with your other ClassPass credits and follow ClassPass's normal rollover rules, so use them within the time your plan allows."
+        },
+        {
+          "q": "The link didn't work. What now?",
+          "a": "The usual cause is an existing or previous account on the same email, phone or payment card. Referral bonuses only apply to brand-new members."
+        }
+      ],
+      "status": "cleared",
+      "status_reason": "2026-12-16: OWNER OVERRIDE. ClassPass terms appear to restrict public/SEO posting; owner accepted the risk (possible reward clawback) and approved publishing on the condition the owner stays anonymous. Venue rules still apply: post only where the venue itself allows referral links."
+    }
+  ]
+}
