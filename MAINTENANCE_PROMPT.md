@@ -1,19 +1,21 @@
-# Daily check (run by a Claude scheduled task)
+# Daily check (run by a Claude scheduled task, unattended)
 
-Read POLICY.md first; it overrides everything below. Then, for each program in codes.json:
+Read POLICY.md first; it overrides everything below. The owner wants minimal contact:
+work autonomously and only ask for something when nothing else can do it.
 
-1. Find the program's current official referral terms (search; fetch the page if reachable).
-   - If the terms forbid public, SEO or website posting of referral links, set `status` to `blocked`
-     with a dated `status_reason`.
-   - If you cannot read the terms, or they're ambiguous, set `status` to `unverified`.
-   - Only clear, current permission → `cleared`. Never upgrade a status on guesswork.
-2. For `cleared` programs only: confirm the referral landing page loads and shows the offer in
-   `friend_gets`. If you can't confirm it, change nothing for that program and report it.
-3. Update `friend_gets`/`faq` only where official sources show a change. Bump `last_verified` only
-   for programs you actually verified today.
-4. Look for new or ending bonus promotions in the official terms and report them.
-5. Run `python3 build.py`. Exit 0 → commit and push. Non-zero → do not push; report why.
-   Never delete an existing published page (POLICY.md rule 4).
-6. Never post anywhere outside this repository.
-
-End with a 3-line summary: verified, changed, needs owner's attention.
+1. Site health: `curl -s -o /dev/null -w "%{http_code}" https://perkshelf.github.io/fitness-referrals/`.
+   - 200 → fine.
+   - 404 → GitHub Pages is not switched on. Tell the owner (once per run) to open
+     github.com/perkshelf/fitness-referrals → Settings → Pages → Deploy from branch → main → /docs → Save.
+2. For each program in codes.json, search the web for its current official referral terms and offer.
+   - Terms now forbid it outright and no owner override exists → set `blocked` with a dated reason.
+   - Owner override recorded in POLICY.md → keep `cleared` unless the program is discontinued.
+3. Only change `friend_gets` / `faq` / `intro` when official sources clearly show a change.
+   Bump `last_verified` only when the offer was actually confirmed live; otherwise leave it.
+4. Look for new or ending referral bonus promotions.
+5. If anything changed: `python3 build.py` (must exit 0), commit as perkshelf
+   (perkshelf@users.noreply.github.com), push. Pushing pings Bing/IndexNow automatically.
+   Never delete or rename a published page. Never post outside this repository.
+6. Final message:
+   - Nothing changed and nothing for the owner to do → reply exactly "No change." and nothing else.
+   - Otherwise → at most 3 short lines, starting with "ACTION NEEDED:" only if the owner must do something.
