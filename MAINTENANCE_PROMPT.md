@@ -6,7 +6,8 @@ work autonomously and only ask for something when nothing else can do it.
 1. Site health: `curl -s -o /dev/null -w "%{http_code}" https://perkshelf.github.io/fitness-referrals/`.
    - 200 → fine.
    - 404 → GitHub Pages is not switched on. Tell the owner (once per run) to open
-     github.com/perkshelf/fitness-referrals → Settings → Pages → Deploy from branch → main → /docs → Save.
+     github.com/perkshelf/fitness-referrals → Settings → Pages → Source: GitHub Actions,
+     then Actions tab → "Deploy site" → Run workflow.
 2. For each program in codes.json, search the web for its current official referral terms and offer.
    - Terms now forbid it outright and no owner override exists → set `blocked` with a dated reason.
    - Owner override recorded in POLICY.md → keep `cleared` unless the program is discontinued.

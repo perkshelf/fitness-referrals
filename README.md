@@ -6,5 +6,5 @@ Static site listing my referral links, built from `codes.json` and served by Git
 - Push to `main`: GitHub Pages redeploys, and `.github/workflows/indexnow.yml` pings Bing and other search engines that use IndexNow.
 - `MAINTENANCE_PROMPT.md` is the monthly instruction for the Claude scheduled task that re-checks the official terms and refreshes the site.
 
-One-time setup: Settings → Pages → Deploy from branch `main`, folder `/docs`. Then add the site to
+One-time setup: Settings → Pages → Source: **GitHub Actions**. Then add the site to
 Google Search Console and Bing Webmaster Tools and submit `sitemap.xml` in each.
